@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>Coze Chat SDK 示例（不推荐公开部署）</title>
+</head>
+<body>
+  <h1>Coze Chat SDK 示例</h1>
+  <p>注意：这个文件会把 Token 暴露在前端源码中，不推荐公开部署。更推荐使用本项目的后端代理版本。</p>
+
+  <script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.19/libs/cn/index.js"></script>
+  <script>
+    new CozeWebSDK.WebChatClient({
+      config: {
+        bot_id: '7638176127919456296',
+      },
+      componentProps: {
+        title: 'Coze',
+      },
+      auth: {
+        type: 'token',
+        token: 'pat_请不要在公开网页中填写真实Token',
+        onRefreshToken: function () {
+          return 'pat_请不要在公开网页中填写真实Token'
+        }
+      }
+    });
+  </script>
+</body>
+</html>
